@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cv-inspection-suite"
+version = "1.0.0"
+description = "Computer Vision Inspection Suite — dependency-free industrial visual inspection"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Ammar Abdel Fattah (عمار عبد الفتاح)" }]
+keywords = ["computer-vision", "inspection", "quality", "image-processing"]
+dependencies = []
+
+[project.scripts]
+cv-inspection = "cv_inspection.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
