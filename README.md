@@ -171,3 +171,14 @@ Ammar Abdel Fattah (عمار عبد الفتاح) — AI Engineer
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+
+---
+
+## 🖼️ Project Snapshot
+
+![Computer Vision Inspection cover](https://capsule-render.vercel.app/api?type=waving&color=0:11998e,100:38ef7d&height=160&section=header&text=Computer%20Vision%20Inspection&fontSize=36&fontColor=ffffff&animation=fadeIn)
+
+![Computer Vision Inspection repository card](https://github-readme-stats.vercel.app/api/pin/?username=marbdalftah72-spec&repo=computer-vision-inspection-suite&theme=tokyonight&hide_border=true)
+
+[🌐 Portfolio](https://marbdalftah72-spec.github.io/portfolio/) · [🐙 GitHub Profile](https://github.com/marbdalftah72-spec)
